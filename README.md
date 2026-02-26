@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on ML projects<br>🌱 I’m currently learning machine learning and artificial intelligence <br>💬 Ask me about machine learning and web development<br>
+🌱 I’m currently learning machine learning and artificial intelligence <br>💬 Ask me about machine learning and web development<br>
 
 
 ## 🌐 Socials:
